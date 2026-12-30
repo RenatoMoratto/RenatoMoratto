@@ -2,7 +2,7 @@
   <h1>Hello! I'm Renato Willyan</h1>
 
   <p>
-    Software Engineer with <strong>4+ years of experience</strong>, specializing in Frontend Development.  
+    Software Engineer with <strong>5+ years of experience</strong>, specializing in Frontend and Mobile Development.  
     I work with <strong>React, TypeScript, and Flutter</strong> building high-performance web and mobile interfaces.  
     Passionate about clean UI, solid architecture, and meaningful product experiences.
   </p>
